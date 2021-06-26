@@ -1,13 +1,5 @@
-# Welcome to my Github. Here, I add stuff that I've made.
+# Brains - Java Back-end
+[Project #1](https://github.com/radoslavboychev/brains/tree/main/project)
 
-## Main
-
-General codes, classes etc
-
-## Homework 
-
-Stuff I've done as homework assignments
-
-## Exercises
-
-Stuff I've made for practice or extra stuff 
+# Other Exercises for the course
+[T01 - Exercises - Tasks](https://github.com/radoslavboychev/brains/tree/main/T01%20-%20Tasks%20-%20Excercises)
